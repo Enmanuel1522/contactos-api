@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Directorio de Contactos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Directorio de Contactos</h1>
+
+    <div class="search-bar">
+      <input type="text" id="buscarNombre" placeholder="Buscar por nombre..." />
+      <button id="btnBuscar">Buscar</button>
+      <button id="btnLimpiarBusqueda">Limpiar</button>
+    </div>
+
+    <div id="mensaje" class="mensaje oculto"></div>
+
+    <form id="formContacto">
+      <h2 id="formTitulo">Nuevo Contacto</h2>
+      <input type="hidden" id="contactoId" />
+
+      <label for="nombre">Nombre *</label>
+      <input type="text" id="nombre" required />
+
+      <label for="telefono">Teléfono *</label>
+      <input type="text" id="telefono" required />
+
+      <label for="correo">Correo</label>
+      <input type="email" id="correo" />
+
+      <label for="empresa">Empresa</label>
+      <input type="text" id="empresa" />
+
+      <label for="notas">Notas</label>
+      <textarea id="notas"></textarea>
+
+      <div class="form-botones">
+        
+        <button type="submit" id="btnGuardar">Guardar</button>
+        <button type="button" id="btnCancelar" class="oculto">Cancelar edición</button>
+
+      </div>
+    </form>
+
+    <div id="loading" class="oculto">Cargando contactos...</div>
+    <table id="tablaContactos">
+      <thead>
+        <tr>
+
+          <th>Nombre</th>
+          <th>Teléfono</th>
+          <th>Correo</th>
+          <th>Empresa</th>
+          <th>Notas</th>
+          <th>Acciones</th>
+          
+        </tr>
+      </thead>
+
+      <tbody id="listaContactos">
+
+      </tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
